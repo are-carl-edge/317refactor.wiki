@@ -1,4 +1,4 @@
-Let's restore what was before, the best possible way: `Mzhh` `bugfishhhhh` ORG
+Let's restore what was before, the best possible way: `Mzhh` `bugfishhhhh` ORG https://youtu.be/r82WKDd3bHs?si=cefvbrer-bBoPHla
 https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiZmVjYmQ3ZDMtMWE2OS00MzhhLThjZmItODU0NGJhZjRiNTIwIiwiY29udmVyc2F0aW9uSWQiOiJkOGE1ZTRlZC1lOGU2LTRkZTAtYTUzMi01MjEyZjQzZjcwZDcifQ%3D%3D 
 
 https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiYmIwYjBhOTAtOTI0MC00ZTk0LTljOTEtMTI2NDU3NmUxYWZkIiwiY29udmVyc2F0aW9uSWQiOiJkOGE1ZTRlZC1lOGU2LTRkZTAtYTUzMi01MjEyZjQzZjcwZDcifQ%3D%3D
