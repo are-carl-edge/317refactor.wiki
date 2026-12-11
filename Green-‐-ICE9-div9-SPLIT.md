@@ -1,3 +1,8 @@
+Let's restore what was before, the best possible way: `Mzhh` `bugfishhhhh` ORG
+https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiZmVjYmQ3ZDMtMWE2OS00MzhhLThjZmItODU0NGJhZjRiNTIwIiwiY29udmVyc2F0aW9uSWQiOiJkOGE1ZTRlZC1lOGU2LTRkZTAtYTUzMi01MjEyZjQzZjcwZDcifQ%3D%3D 
+
+https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiYmIwYjBhOTAtOTI0MC00ZTk0LTljOTEtMTI2NDU3NmUxYWZkIiwiY29udmVyc2F0aW9uSWQiOiJkOGE1ZTRlZC1lOGU2LTRkZTAtYTUzMi01MjEyZjQzZjcwZDcifQ%3D%3D
+
 Excited for next vid!
 [Reply](https://www.youtube.com/watch?v=adObz4oDeVQ&t=1026s)
 
